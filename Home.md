@@ -1,1 +1,4 @@
-Welcome to the Hangman wiki!
+Documentazione necessaria per svolgere l'esercitazione:
+- Testo dell' [[Esercitazione]]
+- [[Diagramma delle classi]]
+- [[Regole del gioco]]
